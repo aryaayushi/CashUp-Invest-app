@@ -1,0 +1,6 @@
+{
+  "appId": "com.invest.app",
+  "appName": "my-invest-app",
+  "webDir": "dist",
+  "bundledWebRuntime": false
+}
